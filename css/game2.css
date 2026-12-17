@@ -2,7 +2,7 @@ main {
   display: flex;
   flex-direction: column;
   width: 100%;
-  background-image: url('../images/bg2.jpg');
+  background-image: url('../img/bg2.jpg');
   background-size: cover;
   background-position: center;
   min-height: 100vh;
@@ -97,7 +97,7 @@ header {
 }
 
 .back {
-  background-image: url('../images/back.png');
+  background-image: url('../img/back.png');
   backface-visibility: hidden;
 }
 

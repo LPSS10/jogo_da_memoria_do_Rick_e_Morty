@@ -1,103 +1,54 @@
-<h1>Memory Game - Rick e Morty</h1>
+# Memory Card — Jogo da Memória do Rick e Morty
 
-<img src="images/logo.png" alt="Logo do Memory Game Rick e Morty" height="250" width="500">
+<img src="images/logo.png" alt="Logo do Jogo da Memória Rick e Morty" height="250" width="500">
+
+[![Jogar Demo](https://img.shields.io/badge/Demo%20Online-Jogar%20Agora-00b5cc?style=for-the-badge&logo=githubpages&logoColor=white)](https://lpss10.github.io/jogo_da_memoria_do_Rick_e_Morty/)
+
+> **[Clique aqui para jogar a demonstração online](https://lpss10.github.io/jogo_da_memoria_do_Rick_e_Morty/)**
+
+---
+
+## Demonstração do Jogo
+
+![Demonstração do Jogo da Memória Rick e Morty](img/demo.png)
+
+---
 
 ## Sobre o Projeto
 
-Um jogo da memória interativo inspirado no universo de **Rick e Morty**, desenvolvido com HTML5, CSS3 e JavaScript puro. O objetivo é encontrar todos os pares de cartas antes que o tempo acabe, avançando pelas diferentes fases até a tela de vitória.
-
----
+Jogo da memória interativo temático de **Rick e Morty**, desenvolvido com **HTML5**, **CSS3** e **JavaScript** puro. O jogador informa seu nome, escolhe a dificuldade e avança pelas fases temáticas dentro do tempo limite até alcançar a vitória ou o *Game Over*.
 
 ## Fases do Jogo
 
-O projeto é dividido em páginas de fases com planos de fundo personalizados (`bg.jpg`, `bg1.jpg`, `bg2.jpg` e `bg3.jpg`) e progressão automática:
+O projeto conta com **4 fases** progressivas (sendo 3 etapas configuradas com contagem de pares em `game.js` e telas dedicadas):
 
-- **Fase 1 (`pages/game.html`)** — 6 pares de cartas (12 cartas)
-- **Fase 2 (`pages/game1.html`)** — 8 pares de cartas (16 cartas)
-- **Fase 3 (`pages/game2.html`)** — 10 pares de cartas (20 cartas)
-- **Fase 4 (`pages/game3.html`)** — Desafio final antes da tela de vitória (`pages/vitoria.html`)
-
-*(Também conta com a tela de **Game Over** em `pages/gameover.html` caso o cronômetro chegue a zero antes da conclusão da fase.)*
-
----
+- **Fase 1 (`game.html`)** — Primeira etapa do jogo com trilha sonora e HUD completo.
+- **Fase 2 (`game1.html`)** — Segunda etapa temática com fundo próprio.
+- **Fase 3 (`game2.html`)** — Terceira etapa temática com novo cenário.
+- **Fase 4 (`game3.html`)** — Etapa final antes da tela de vitória (`vitoria.html`).
 
 ## Funcionalidades
 
-- **Tela de Login e Dificuldade (`index.html`):**
-  - Validação do nome do jogador (o botão *Play* só é habilitado após digitar o nome).
-  - Seleção de 3 níveis de dificuldade que definem o tempo limite:
-    - **Fácil:** 90 segundos
-    - **Normal:** 60 segundos (padrão)
-    - **Difícil:** 35 segundos
-  - Persistência de nome, dificuldade e tempo usando `localStorage`.
-- **Mecânica do Jogo da Memória (`js/game.js`):**
-  - Embaralhamento aleatório das cartas a cada partida/reinício.
-  - Animação 3D de virar cartas (`rotateY`) e efeito visual para pares já encontrados.
-  - Bloqueio temporário do tabuleiro para evitar cliques extras durante a verificação dos pares.
-  - Cronômetro regressivo em tempo real com redirecionamento automático para *Game Over*.
-  - Botão **Reiniciar** para recomeçar a fase atual a qualquer momento.
-  - Modal de conclusão de fase com o tempo gasto e botão para avançar.
-- **Trilha Sonora e Controle de Som:**
-  - Música de fundo em loop (`audio/theme.mp3`) com volume ajustado.
-  - Desbloqueio automático de áudio na primeira interação do usuário (compatível com políticas de autoplay dos navegadores).
-  - Botão **Som: Ligado / Mudo** (implementado em `game.html`), salvando a preferência no `localStorage`.
-- **Telas Finais:**
-  - **Vitória (`pages/vitoria.html`):** Exibe o nome do jogador, a dificuldade vencida e opções para jogar novamente ou voltar ao início.
-  - **Game Over (`pages/gameover.html`):** Mostra em qual fase o tempo acabou e oferece o botão para retornar ao menu inicial.
-
----
+- **Tela inicial (`index.html`):** cadastro do nome do jogador (com validação para liberar o botão *Play*) e escolha da dificuldade:
+  - **Fácil:** 90s
+  - **Normal:** 60s
+  - **Difícil:** 35s
+- **Cronômetro regressivo:** contagem do tempo por fase, redirecionando para `gameover.html` se o tempo acabar.
+- **Controle de áudio (`theme.mp3`):** música de fundo em loop com opção de ligar/mudo persistida no `localStorage`.
+- **Feedback de fim de partida:** modal de conclusão de fase, tela de vitória (`vitoria.html`) com resumo do jogador e dificuldade, e tela de *Game Over* (`gameover.html`).
 
 ## Tecnologias Utilizadas
 
-- **HTML5** — Estrutura semântica das páginas e modais.
-- **CSS3** — Estilização responsiva (Grid Layout, Flexbox, media queries e transformações 3D para o efeito das cartas).
-- **JavaScript (ES6+)** — Lógica do jogo, temporizador, manipulação do DOM, `localStorage` e controle de áudio (`Audio API`).
-- **Google Fonts** — Fonte retrô *Press Start 2P*.
-
----
-
-## Estrutura de Pastas
-
-```text
-jogo-da-memoria-rick-e-morty/
-├── audio/
-│   └── theme.mp3
-├── css/
-│   ├── reset.css
-│   ├── login.css
-│   ├── game.css
-│   ├── game1.css
-│   ├── game2.css
-│   ├── game3.css
-│   └── vitoria.css
-├── images/
-│   ├── logo.png
-│   ├── cerebro.jpg
-│   ├── brain.png
-│   ├── back.png
-│   ├── bg.jpg / bg1.jpg / bg2.jpg / bg3.jpg
-│   └── (personagens).png
-├── js/
-│   ├── login.js
-│   └── game.js
-├── pages/
-│   ├── game.html
-│   ├── game1.html
-│   ├── game2.html
-│   ├── game3.html
-│   ├── gameover.html
-│   └── vitoria.html
-├── index.html
-└── README.md
-```
-
----
+- **HTML5:** estrutura das telas (`index.html`, fases, vitória e *game over*).
+- **CSS3:** estilização temática, animações de cartas em 3D, layout responsivo e telas de resultado.
+- **JavaScript (ES6+):** embaralhamento, validação de pares, temporizador, persistência em `localStorage` e controle de áudio.
+- **Áudio:** trilha sonora em MP3 (`theme.mp3`).
 
 ## Créditos e Inspiração
 
-Este projeto foi desenvolvido com base e inspiração no jogo da memória criado pelo canal **Manual do Dev**:
+Este projeto foi desenvolvido com inspiração no jogo da memória criado pelo canal **Manual do Dev**:
 
 - **Canal no YouTube:** [Manual do Dev](https://www.youtube.com/@ManualdoDev)
 - **Repositório de referência:** [manualdodev/memory-game](https://github.com/manualdodev/memory-game)
 
-> *Nota: Este repositório é uma adaptação temática de Rick e Morty, expandindo a ideia original com múltiplas fases, seleção de dificuldade, trilha sonora e telas de vitória e game over.*
+> *Nota: Este repositório contém adaptações temáticas de Rick e Morty, níveis, cronômetro, áudio e telas adicionais desenvolvidos para o projeto.*
