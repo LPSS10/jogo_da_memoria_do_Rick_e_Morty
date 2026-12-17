@@ -1,6 +1,6 @@
 # Memory Card — Jogo da Memória do Rick e Morty
 
-<img src="images/logo.png" alt="Logo do Jogo da Memória Rick e Morty" height="250" width="500">
+<img src="img/logo.png" alt="Logo do Jogo da Memória Rick e Morty" height="250" width="500">
 
 [![Jogar Demo](https://img.shields.io/badge/Demo%20Online-Jogar%20Agora-00b5cc?style=for-the-badge&logo=githubpages&logoColor=white)](https://lpss10.github.io/jogo_da_memoria_do_Rick_e_Morty/)
 
@@ -10,7 +10,10 @@
 
 ## Demonstração do Jogo
 
-![Demonstração do Jogo da Memória Rick e Morty](img/demo.png)
+![Demonstração do Jogo da Memória Rick e Morty Tela de inicio](img/demo.png)
+![Demonstração do Jogo da Memória Rick e Morty fase 1](img/demo1.png)
+![Demonstração do Jogo da Memória Rick e Morty Tela de Game Over](img/demo2.png)
+
 
 ---
 
