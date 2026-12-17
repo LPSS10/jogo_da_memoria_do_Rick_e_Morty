@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/game.css">
+  <title>Memory Game | Game Over</title>
+</head>
+
+<body>
+
+  <main class="gameover-screen">
+    <div class="modal">
+      <h1 class="modal__title">Game Over!</h1>
+      <p class="modal__message" id="gameover-message">O tempo acabou antes de você concluir a fase.</p>
+      <div class="modal__actions">
+        <a href="../index.html" class="modal__btn modal__btn--primary">Voltar ao início</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const player = localStorage.getItem('player') || 'Jogador';
+    const lastStage = localStorage.getItem('lastStage') || '1';
+    const messageEl = document.getElementById('gameover-message');
+    messageEl.textContent = `${player}, o tempo acabou na Fase ${lastStage}!`;
+  </script>
+
+</body>
+
+</html>

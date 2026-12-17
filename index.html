@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/login.css">
+
+  <script defer src="./js/login.js"></script>
+  <link rel="shortcut icon" href="./images/brain.png" type="image/x-icon">
+  <title>Memory Game Rick e Morty | Login</title>
+</head>
+
+<body>
+
+  <form class="login-form">
+
+    <div class="login__header">
+      <img src="./images/logo.png" alt="logo">
+      <img src="./images/cerebro.jpg" alt="brain icon" class="login__icon">
+      <h1>Memory Game</h1>
+    </div>
+
+    <label for="player-name" class="sr-only">Nome do jogador</label>
+    <input id="player-name" type="text" placeholder="Seu nome" class="login__input">
+
+    <div class="login__difficulty">
+      <span class="login__difficulty-title">Escolha a dificuldade:</span>
+      <label class="login__difficulty-option">
+        <input type="radio" name="difficulty" value="easy">
+        Fácil (90s)
+      </label>
+      <label class="login__difficulty-option">
+        <input type="radio" name="difficulty" value="normal" checked>
+        Normal (60s)
+      </label>
+      <label class="login__difficulty-option">
+        <input type="radio" name="difficulty" value="hard">
+        Difícil (35s)
+      </label>
+    </div>
+
+    <button type="submit" class="login__button" disabled>Play</button>
+
+  </form>
+
+</body>
+
+</html>

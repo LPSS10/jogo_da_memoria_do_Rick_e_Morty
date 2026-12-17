@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/game3.css">
+
+  <script defer src="../js/game.js"></script>
+
+  <title>Memory Game | Fase 4</title>
+</head>
+
+<body data-stage="3" data-next-page="vitoria.html">
+
+  <main>
+    <header>
+      <div class="hud-left">
+        <span class="player"></span>
+        <span class="stage-info">Fase 4</span>
+      </div>
+      <div class="hud-right">
+        <span>Tempo: <span class="timer">60</span>s</span>
+        <button type="button" class="restart-btn">Reiniciar</button>
+      </div>
+    </header>
+
+    <div class="grid"></div>
+
+    <div class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="modal">
+        <h2 class="modal__title"></h2>
+        <p class="modal__message"></p>
+        <div class="modal__actions">
+          <button type="button" class="modal__btn modal__btn--primary">Próxima fase</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+
+</html>

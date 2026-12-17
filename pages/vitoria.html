@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/vitoria.css">
+  <title>Memory Game | Vitória</title>
+</head>
+
+<body>
+
+  <main class="victory-screen">
+    <section class="victory-card" aria-labelledby="victory-title">
+      <span class="victory-badge">Missão concluída</span>
+      <h1 id="victory-title" class="victory-title">Você venceu!</h1>
+      <p id="victory-message" class="victory-message">
+        Parabéns! Você completou o desafio com sucesso.
+      </p>
+
+      <div class="victory-stats">
+        <div class="stat-box">
+          <span class="stat-label">Jogador</span>
+          <strong id="stat-player" class="stat-value">Jogador</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Dificuldade</span>
+          <strong id="stat-difficulty" class="stat-value">Normal</strong>
+        </div>
+      </div>
+
+      <div class="victory-actions">
+        <a href="./game.html" class="btn btn--primary">Jogar novamente</a>
+        <a href="../index.html" class="btn btn--secondary">Voltar ao início</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const DIFFICULTY_LABELS = {
+      easy: 'Fácil (90s)',
+      normal: 'Normal (60s)',
+      hard: 'Difícil (35s)',
+    };
+
+    const player = (localStorage.getItem('player') || 'Jogador').trim() || 'Jogador';
+    const difficultyKey = localStorage.getItem('difficulty') || 'normal';
+    const difficultyLabel = DIFFICULTY_LABELS[difficultyKey] || 'Normal';
+
+    document.getElementById('stat-player').textContent = player;
+    document.getElementById('stat-difficulty').textContent = difficultyLabel;
+    document.getElementById('victory-message').textContent =
+      `Mandou bem, ${player}! Você venceu todas as etapas no nível ${difficultyLabel}.`;
+  </script>
+
+</body>
+
+</html>

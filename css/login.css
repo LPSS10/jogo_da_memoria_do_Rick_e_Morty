@@ -1,0 +1,104 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.login-form {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.login__header {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.login__header img {
+  width: 250px;
+  max-width: 100%;
+}
+
+.login__header .login__icon {
+  width: 80px;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+.login__header h1 {
+  color: #333;
+  font-size: 1.5em;
+  margin-top: 10px;
+}
+
+.login__input {
+  border: 2px solid #333;
+  border-radius: 8px;
+  color: #333;
+  font-size: 1em;
+  margin-bottom: 16px;
+  max-width: 300px;
+  outline: none;
+  padding: 15px;
+  width: 100%;
+}
+
+.login__input:focus {
+  border-color: #00b5cc;
+  box-shadow: 0 0 0 2px rgba(0, 181, 204, 0.25);
+}
+
+.login__difficulty {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  max-width: 300px;
+  width: 100%;
+  color: #333;
+  font-size: 0.95em;
+}
+
+.login__difficulty-title {
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.login__difficulty-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.login__button {
+  background-color: #00b5cc;
+  border: 3px solid #b2df28;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1em;
+  max-width: 300px;
+  padding: 15px;
+  width: 100%;
+}
+
+.login__button:disabled {
+  background-color: #eee;
+  border: 2px solid #969595;
+  color: #aaa;
+  cursor: auto;
+}

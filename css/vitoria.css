@@ -1,0 +1,127 @@
+.victory-screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background-image: url('../images/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.victory-screen::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 20, 30, 0.65);
+  z-index: 0;
+}
+
+.victory-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 460px;
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 4px solid #b2df28;
+  border-radius: 14px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+}
+
+.victory-badge {
+  display: inline-block;
+  background-color: rgba(0, 181, 204, 0.15);
+  color: #008699;
+  border: 1px solid #00b5cc;
+  border-radius: 999px;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  margin-bottom: 14px;
+}
+
+.victory-title {
+  font-size: 2rem;
+  color: #1f2933;
+  margin-bottom: 10px;
+}
+
+.victory-message {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.victory-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.stat-box {
+  background-color: #f3f6f8;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: #616e7c;
+  text-transform: uppercase;
+}
+
+.stat-value {
+  font-size: 1rem;
+  color: #1f2933;
+}
+
+.victory-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 150ms ease, filter 150ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.96);
+}
+
+.btn--primary {
+  background-color: #00b5cc;
+  border: 2px solid #b2df28;
+  color: #fff;
+}
+
+.btn--secondary {
+  background-color: #e5e7eb;
+  color: #1f2933;
+}
+
+@media (max-width: 420px) {
+  .victory-stats {
+    grid-template-columns: 1fr;
+  }
+}
